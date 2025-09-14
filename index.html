@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JUANDI TOUR – Quindío</title>
+<meta name="description" content="Recorridos desde Hotel Campestre Montecarlo: Cocora, Salento, Filandia con Finca Recuca, termales y balsaje por el Río La Vieja.">
+<link rel="icon" href="images/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="images/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://unpkg.com">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="topbar">
+        <div class="brand">
+          <div class="flag" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div>
+            <div class="kicker">Estilo: moderno • minimalista</div>
+            <small>Paleta: azul marino, amarillo, rojo</small>
+          </div>
+        </div>
+        <div class="hotel-logo" aria-label="Logo Hotel Campestre Montecarlo">
+          <img class="logo" src="images/render_p1.png" alt="Hotel Campestre Montecarlo">
+        </div>
+      </div>
+      <h1>JUANDI TOUR</h1>
+      <p>Experiencias saliendo desde <strong>Hotel Campestre Montecarlo</strong>. Cultura cafetera, naturaleza y diversión con guías locales.</p>
+      <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap">
+        <a class="btn btn-primary" href="#tours"><span class="icon" aria-hidden="true">🚐</span> Ver Tours</a>
+        <a class="btn btn-secondary" href="#mapa"><span class="icon" aria-hidden="true">🗺️</span> Ver Mapa</a>
+        <a class="btn btn-danger" id="cta-whatsapp" href="#" target="_blank" rel="noopener"><span class="icon" aria-hidden="true">📲</span> Reservar por WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="top" aria-label="Navegación principal">
+    <a href="#tours">Tours</a>
+    <a href="#mapa">Mapa</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <main id="main" class="wrap">
+    <section id="nosotros" class="section">
+      <h2>Quiénes somos</h2>
+      <p>JUANDI TOUR nace con el propósito de mostrar la cultura, los paisajes y la calidez del Quindío a través de recorridos auténticos y seguros. Somos un equipo local apasionado por el café, la naturaleza y las tradiciones; diseñamos experiencias para que cada visitante se lleve recuerdos inolvidables.</p>
+    </section>
+
+    <section id="tours" class="section">
+      <h2>Tours destacados</h2>
+      <p class="pill">Todos los recorridos salen desde Hotel Campestre Montecarlo</p>
+      <div id="tours-list" class="section" aria-live="polite"></div>
+    </section>
+
+    <section id="mapa" class="section">
+      <h2>Mapa de recorridos</h2>
+      <div id="map"></div>
+    </section>
+
+    <section id="contacto" class="section">
+      <h2>Contacto</h2>
+      <p><strong>Punto de salida:</strong> Hotel Campestre Montecarlo (Quindío)</p>
+      <p>Horarios de salida sugeridos: 8:00 AM • Itinerarios flexibles.</p>
+      <p>WhatsApp: <a id="contact-whatsapp" href="#" target="_blank" rel="noopener">Agregar número</a></p>
+      <p>Email: <a id="contact-email" href="#">Agregar correo</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div id="qr-unico" aria-label="Código QR para abrir la página"></div>
+    <small>Escanéame para abrir esta página</small>
+    <p>¡Gracias por viajar con JUANDI TOUR!</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
